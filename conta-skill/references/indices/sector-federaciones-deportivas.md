@@ -1,0 +1,129 @@
+# Orden de 2 de febrero de 1994 por la que se aprueban las normas de adaptación del Plan General de Contabilidad a las Federaciones deportivas
+
+BOE-A-1994-2986 · actualizado 1995-01-01 · https://www.boe.es/eli/es/o/1994/02/02/(1)
+
+
+## ../textos/sector-federaciones-deportivas-01.md
+- L3-2: Preámbulo
+- L3-30: Orden de 2 de febrero de 1994 por la que se aprueban las normas de adaptación del Plan General de Contabilidad
+- L31-36: Primero.
+- L37-48: Segundo.
+- L49-74: I (hasta: I)
+- L75-176: II
+- L177-182: III
+- L183-188: IV
+- L189-228: PRIMERA PARTE. Principios contables
+- L229-326: Grupo 1. Financiación básica (hasta: Grupo 1. Financiación básica)
+- L327-512: Grupo 2. Inmovilizado
+- L513-546: Grupo 3. Existencias
+- L547-720: Grupo 4. Acreedores y deudores de la actividad
+- L721-886: Grupo 5.* Cuentas financieras
+- L887-1224: Grupo 6.* Compras y gastos
+- L1225-1378: Grupo 7.* Ventas e Ingresos
+- L1379-1384: Grupo 1*. Financiación básica (hasta: Grupo 1*. Financiación básica)
+- L1385-1400: 10. CAPITAL
+- L1401-1412: 11. RESERVAS
+- L1413-1462: 12. RESULTADOS PENDIENTES DE APLICACIÓN
+- L1463-1516: 13. INGRESOS A DISTRIBUIR EN VARIOS EJERCICIOS
+- L1517-1606: 14. PROVISIONES PARA RIESGOS Y GASTOS
+- L1607-1636: 15. EMPRÉSTITOS Y OTRAS EMISIONES ANÁLOGAS
+- L1637-1706: 16. DEUDAS A LARGO PLAZO CON ENTIDADES VINCULADAS. (*)
+- L1707-1788: 17. DEUDAS A LARGO PLAZO POR PRÉSTAMOS RECIBIDOS Y OTROS CONCEPTOS
+- L1789-1822: 18. FIANZAS Y DEPÓSITOS RECIBIDOS A LARGO PLAZO
+- L1823-1826: Grupo 2.* Inmovilizado
+- L1827-1856: 20. GASTOS DE ESTABLECIMIENTO
+- L1857-1976: 21. INMOVILIZACIONES INMATERIALES
+
+## ../textos/sector-federaciones-deportivas-02.md
+- L3-68: 22. INMOVILIZACIONES MATERIALES
+- L69-108: 23. INMOVILIZACIONES MATERIALES EN CURSO
+- L109-210: 24. INVERSIONES FINANCIERAS EN ENTIDADES VINCULADAS (*).
+- L211-344: 25. OTRAS INVERSIONES FINANCIERAS PERMANENTES
+- L345-378: 26. FIANZAS Y DEPÓSITOS CONSTITUIDOS A LARGO PLAZO
+- L379-440: 27. GASTOS A DISTRIBUIR EN VARIOS EJERCICIOS
+- L441-470: 28. AMORTIZACIÓN ACUMULADA DEL INMOVILIZADO
+- L471-572: 29. PROVISIONES DE INMOVILIZADO
+- L573-594: 30. MATERIAL DEPORTIVO (*) (hasta: 30. MATERIAL DEPORTIVO (*))
+- L595-606: 31. BIENES DESTINADOS A LA VENTA (*)
+- L607-634: 32. OTROS APROVISIONAMIENTOS
+- L635-652: 39. PROVISIONES POR DEPRECIACIÓN DE EXISTENCIAS
+- L653-656: Grupo 4.* Acreedores y deudores de la actividad
+- L657-720: 40. PROVEEDORES Y OTROS ACREEDORES (*)
+- L721-790: 41. AFILIADOS Y OTRAS ENTIDADES DEPORTIVAS ACREEDORAS (*)
+- L791-898: 43. AFILIADOS Y OTRAS ENTIDADES DEPORTIVAS DEUDORAS (*)
+- L899-966: 44. DEUDORES VARIOS
+- L967-1000: 46. PERSONAL
+- L1001-1288: 47. ADMINISTRACIONES PUBLICAS
+- L1289-1318: 48. AJUSTES POR PERIODIFICACIÓN
+- L1319-1344: 49. PROVISIONES DE LA ACTIVIDAD (*)
+- L1345-1348: Grupo 5.* Cuentas financieras
+- L1349-1404: 50. EMPRÉSTITOS Y OTRAS EMISIONES ANÁLOGAS A CORTO PLAZO
+- L1405-1506: 51. DEUDAS A CORTO PLAZO CON ENTIDADES VINCULADAS (*)
+- L1507-1624: 52. DEUDAS A CORTO PLAZO POR PRÉSTAMOS RECIBIDOS Y OTROS CONCEPTOS
+- L1625-1730: 53. INVERSIONES FINANCIERAS A CORTO PLAZO EN ENTIDADES VINCULADAS (*)
+- L1731-1888: 54. OTRAS INVERSIONES FINANCIERAS TEMPORALES
+- L1889-1950: 55. OTRAS CUENTAS NO BANCARIAS
+- L1951-2016: 56. FIANZAS Y DEPÓSITOS RECIBIDOS Y CONSTITUIDOS A CORTO PLAZO
+- L2017-2054: 57. TESORERÍA
+- L2055-2084: 58. AJUSTES POR PERIODIFICACIÓN
+
+## ../textos/sector-federaciones-deportivas-03.md
+- L3-72: 59. PROVISIONES FINANCIERAS
+- L73-78: Grupo 6.* Compras y gastos
+- L79-116: 60. COMPRAS
+- L117-144: 61. VARIACIÓN DE EXISTENCIAS
+- L145-218: 62. SERVICIOS EXTERIORES
+- L219-340: 63. TRIBUTOS
+- L341-398: 64. GASTOS DE PERSONAL
+- L399-466: 65. OTROS GASTOS DE GESTIÓN
+- L467-538: 66. GASTOS FINANCIEROS
+- L539-586: 67. PÉRDIDAS PROCEDENTES DEL INMOVILIZADO Y GASTOS EXCEPCIONALES
+- L587-606: 68. DOTACIONES PARA AMORTIZACIONES
+- L607-676: 69. DOTACIONES A LAS PROVISIONES
+- L677-682: Grupo 7.* Ventas e ingresos
+- L683-746: 70. INGRESOS FEDERATIVOS Y VENTAS (*)
+- L747-798: 73. TRABAJOS REALIZADOS PARA LA ENTIDAD
+- L799-818: 74. SUBVENCIONES A LA EXPLOTACIÓN
+- L819-854: 75. OTROS INGRESOS DE GESTIÓN
+- L855-922: 76. INGRESOS FINANCIEROS
+- L923-978: 77. BENEFICIOS PROCEDENTES DEL INMOVILIZADO E INGRESOS EXCEPCIONALES
+- L979-1050: 79. EXCESOS Y APLICACIONES DE PROVISIONES
+- L1051-1058: 1.ª Documentos que integran las cuentas anuales (hasta: 1.ª Documentos que integran las cuentas anuales)
+- L1059-1066: 2.ª Formulación de cuentas anuales
+- L1067-1106: 4.ª Balance (hasta: 4.ª Balance)
+- L1107-1124: 5.ª Cuenta de pérdidas y ganancias
+- L1125-1134: 6.ª Memoria
+- L1135-1212: 7.ª Cuadro de financiación
+- L1213-1216: 8.ª Número medio de trabajadores
+- L1217-1222: 9.ª Operaciones con entidades vinculadas
+- L1223-1226: 10.ª Estados financieros intermedios
+- L1227-1356: Balance (hasta: Ejercicio ..................)
+- L1357-1414: Cuenta de Pérdidas y Ganancias (hasta: MEMORIA)
+
+## ../textos/sector-federaciones-deportivas-04.md
+- L3-398: Contenido de la Memoria
+- L399-510: Conciliación del resultado contable con la base imponible del Impuesto sobre Sociedades
+- L511-595: Cuadro de financiación ejercicio ................
+- L596-603: 1.ª Desarrollo de principios contables (hasta: 1.ª Desarrollo de principios contables)
+- L604-639: 2.ª Inmovilizado material
+- L640-661: 3.ª Normas particulares sobre inmovilizado material
+- L662-665: 4.ª Inmovilizado inmaterial
+- L666-701: 5.ª Normas particulares sobre el inmovilizado inmaterial
+- L702-711: 6.ª Gastos de establecimiento
+- L712-735: 7.ª Gastos a distribuir en varios ejercicios
+- L736-761: 8.ª Valores negociables
+- L762-773: 9.ª Créditos no comerciales
+- L774-777: 10.ª Obligaciones propias
+- L778-785: 11.ª Deudas no comerciales
+- L786-791: 12.ª Deudores y acreedores por actividades deportivas
+- L792-829: 13.ª Existencias
+- L830-881: 14.ª Diferencias de cambio en moneda extranjera
+- L882-887: 15.ª Impuesto sobre el Valor Añadido
+- L888-937: 16.ª Impuesto sobre Sociedades
+- L938-955: 17.ª Compras y otros gastos
+- L956-975: 18.ª Ventas y otros ingresos
+- L976-979: 19.ª Dotaciones a la provisión para pensiones y obligaciones similares
+- L980-1005: 20.ª Subvenciones recibidas
+- L1006-1013: 21.ª Fondo de reversión
+- L1014-1019: 22.ª Cambios en criterios contables y estimaciones
+- L1020-1032: 23.ª Principios y normas de contabilidad generalmente aceptados

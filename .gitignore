@@ -1,0 +1,7 @@
+# Solo se publica la skill y su documentación
+/*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/conta-skill/
+.DS_Store
