@@ -1,0 +1,12 @@
+{
+  "name": "conta-skill",
+  "owner": { "name": "Daniel Galíndez M." },
+  "description": "Contabilidad española con los textos normativos como fuente",
+  "plugins": [
+    {
+      "name": "conta-skill",
+      "source": "./conta-skill",
+      "description": "Dudas de registro, valoración, asientos y cuentas anuales en España, citando norma y apartado"
+    }
+  ]
+}

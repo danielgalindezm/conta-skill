@@ -8,6 +8,18 @@ referencias. No ejecuta código ni necesita conexión, claves ni dependencias.
 
 ## Instalación
 
+### Como plugin de Claude Code
+
+```bash
+claude plugin marketplace add danielgalindezm/conta-skill
+```
+
+```bash
+claude plugin install conta-skill@conta-skill
+```
+
+Conviene usar un solo método de instalación, para que la skill no aparezca dos veces.
+
 ### Con el instalador `skills`
 
 Requiere Node.js. Detecta los agentes presentes y permite elegir en cuáles instalar:

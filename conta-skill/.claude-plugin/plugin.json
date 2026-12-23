@@ -1,0 +1,10 @@
+{
+  "name": "conta-skill",
+  "version": "1.0.0",
+  "description": "Dudas de registro, valoración, asientos y cuentas anuales en España, citando norma y apartado",
+  "author": { "name": "Daniel Galíndez M.", "url": "https://github.com/danielgalindezm" },
+  "homepage": "https://github.com/danielgalindezm/conta-skill",
+  "repository": "https://github.com/danielgalindezm/conta-skill",
+  "license": "MIT",
+  "keywords": ["contabilidad", "PGC", "España", "ICAC"]
+}

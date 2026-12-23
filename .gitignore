@@ -3,5 +3,6 @@
 !/.gitignore
 !/README.md
 !/LICENSE
+!/.claude-plugin/
 !/conta-skill/
 .DS_Store
